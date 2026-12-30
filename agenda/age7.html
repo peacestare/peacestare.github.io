@@ -31,13 +31,13 @@ body{font-family:'Amiri',serif;background:#f1e8d2;color:#3a2c1c;overflow-x:hidde
 .wrap.wide{max-width:1180px}
 .lead{color:#6d5433;font-size:20px;line-height:2;margin-bottom:30px}
 .cards{display:block}
-.card{display:grid;grid-template-columns:64px 1fr auto;gap:20px;align-items:center;padding:16px 6px;border-top:1px solid #d8c69c;text-decoration:none}
+.card{display:grid;grid-template-columns:64px minmax(0,1fr) auto;column-gap:20px;row-gap:4px;align-items:center;padding:16px 6px;border-top:1px solid #d8c69c;text-decoration:none}
 .card:last-child{border-bottom:1px solid #d8c69c}
 .card:hover,.card:focus-visible{background:#f1e8d2}
-.card .n{font-size:24px;color:#8a6d3b;text-align:center}
-.card h3{font-size:26px;color:#4a3018;line-height:1.45}
-.card p{color:#6d5433;line-height:1.85;font-size:17.5px}
-.card .go{display:inline-block;margin-top:6px;color:#8a6d3b;font-weight:700;font-size:17px}
+.card .n{grid-column:1;grid-row:1/span 2;font-size:24px;color:#8a6d3b;text-align:center}
+.card h3{grid-column:2;min-width:0;font-size:26px;color:#4a3018;line-height:1.45}
+.card p{grid-column:2;min-width:0;color:#6d5433;line-height:1.85;font-size:17.5px}
+.card .go{grid-column:3;grid-row:1/span 2;display:inline-block;color:#8a6d3b;font-weight:700;font-size:17px;white-space:nowrap}
 article{font-size:20px;line-height:2.1}
 article p{margin-bottom:18px}
 article h2{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(26px,3.6vw,36px);line-height:1.6;margin:38px 0 14px;color:#4a3018}
@@ -68,7 +68,7 @@ article th{background:#f1e8d2;color:#4a3018}
 .ext{border-bottom:1px dotted #8a6d3b;padding-bottom:2px;text-decoration:none}
 .ext:hover,.ext:focus-visible{color:#8a6d3b}
 .copy{margin-top:34px;color:#8a6d3b;font-size:16.5px;line-height:1.9;border-top:1px solid #d8c69c;padding-top:18px}
-@media(max-width:760px){.top{padding:10px 4vw}.top .brand{font-size:18px}.top nav{font-size:15.5px}.top nav a{padding:4px 8px}article{font-size:18.5px}.wrap{padding:32px 5vw 20px;margin:16px 12px 0}.band{margin:16px 12px 0}.foot{margin:32px 12px 16px}.card{grid-template-columns:44px 1fr;gap:12px}.card .go{display:none}}
+@media(max-width:760px){.top{padding:10px 4vw}.top .brand{font-size:18px}.top nav{font-size:15.5px}.top nav a{padding:4px 8px}article{font-size:18.5px}.wrap{padding:32px 5vw 20px;margin:16px 12px 0}.band{margin:16px 12px 0}.foot{margin:32px 12px 16px}.card{grid-template-columns:44px minmax(0,1fr);column-gap:12px}.card h3{font-size:23px}.card .go{display:none}}
 </style>
 </head>
 <body>
@@ -90,7 +90,7 @@ article th{background:#f1e8d2;color:#4a3018}
 <p>12- ومع تحول هذا العلم إلى علم لدولة الوحدة أصبح علماً تقتبسه كثير من الدول العربية، وأصبح علماً منافساً لعلم الثورة العربية الكبرى ذي الألوان الثلاثة الأخضر والأبيض والأسود والذي اشتقت منه كثير من دول المشرق أعلامها، وبعد الانفصال استمر العلم المصري على صورته مثلما استمر أسم الجمهورية العربية المتحدة، وكان قد تقرر إضافة نجم ثالث إلى العلم، وبعد مفاوضات الوحدة الثلاثية بين مصر سوريا والعراق سنة 1964، ولكن هذه الإضافة لم تتم في العلم المصري .</p>
 <p>13- وفي سنة 1971 ومع إعلان إتحاد الجمهوريات العربية بين مصر وسوريا وليبيا حل الصقر محل النجوم في هذا العلم وهو الذي خاض الجيش المصري حرب 6 أكتوبر 1973 تحته، و ارتفع على الضفة الشرقية للقناة وعلى سيناء بعد جلاء القوات الإسرائيلية منها،</p>
 <p>14- و في 1984 تغير الشعار فحل النسر محل الصقر الذي ما زال مستخدماً حتى اليوم .</p>
-<h3>صور من الموقع الأصلي</h3>
+<h3>صور</h3>
 <div class="gallery">
 <figure><img data-asset="../img/original2/index_files/agenda_files/age7_files/g10.png.b64.txt" data-mime="image/webp" alt="العلم الاهلى \&quot; المصرى \" loading="lazy"></figure>
 <figure><img data-asset="../img/original2/index_files/agenda_files/age7_files/g11.png.b64.txt" data-mime="image/webp" alt="العلم الاهلى \&quot; المصرى \" loading="lazy"></figure>
