@@ -1,3 +1,3 @@
 # مجموعات نجم السلام الكشفية
 
-https://peacestare.github.io
+https://peacestare.vercel.app
