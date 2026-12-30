@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مجموعات نجم السلام الكشفية</title>
+<meta name="description" content="مجموعات نجم السلام الكشفية: كشافة ومرشدات، ترانيم وعظات، شاراتى، برامجى، رحلاتى، معسكراتى، أجندتى، هيا بنا نتعلم، مجلتى الشهرية.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link href="fonts.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+body{font-family:'Almarai',sans-serif;background:#0d1512;color:#f5f1e6;overflow-x:hidden}
+.hero{position:relative;min-height:96svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(6,12,9,.95) 4%,rgba(6,12,9,.5) 42%,rgba(6,12,9,.18) 68%,rgba(6,12,9,.55) 100%)}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:22px 5vw;margin-bottom:auto;font-family:'Cairo',sans-serif;font-weight:800}
+.top .brand{display:inline-flex;align-items:center;gap:9px;font-size:19px;white-space:nowrap;background:rgba(6,12,9,.62);padding:9px 18px;border-radius:999px;backdrop-filter:blur(6px)}
+.top .brand b{color:#f2b33d}
+.top .brand img{width:40px;height:40px}
+.top nav{display:flex;gap:8px;font-size:15px;font-weight:700;background:rgba(6,12,9,.62);padding:6px;border-radius:999px;backdrop-filter:blur(6px)}
+.top nav a{padding:6px 14px;border-radius:999px;white-space:nowrap}
+.top nav a:hover,.top nav a:focus-visible{background:#f2b33d;color:#17231b}
+.hero-in{position:relative;z-index:2;padding:0 5vw 54px}
+.kicker{display:inline-block;color:#ffd27a;background:rgba(6,12,9,.66);font-family:'Cairo',sans-serif;font-weight:800;font-size:16px;letter-spacing:.4px;padding:8px 18px;border-radius:999px;margin-bottom:16px;backdrop-filter:blur(6px)}
+h1{font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(56px,11.5vw,158px);line-height:1.22;text-shadow:0 3px 28px rgba(0,0,0,.45)}
+h1 .thin{display:block;font-weight:400;font-size:.42em;color:#f0e8d2;line-height:1.5;margin-top:2px}
+.hero p{max-width:680px;font-size:19px;line-height:1.9;color:#f0ead8;margin-top:18px;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.cta{display:inline-block;margin-top:26px;background:#f2b33d;color:#17231b;font-family:'Cairo',sans-serif;font-weight:900;padding:14px 34px;border-radius:999px;font-size:17px}
+.cta:hover,.cta:focus-visible{background:#ffd27a}
+.marquee{background:#f2b33d;color:#17231b;overflow:hidden;padding:13px 0;font-family:'Cairo',sans-serif;font-weight:900;font-size:19px;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}}
+.index{padding:84px 5vw 30px;max-width:1280px;margin:auto}
+.index h2{font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(36px,5vw,58px);margin-bottom:8px}
+.index .sub{color:#b7c2b2;margin-bottom:44px;font-size:17px;line-height:1.8}
+.row{display:grid;grid-template-columns:84px 1fr 300px;gap:30px;align-items:center;padding:26px 0;border-top:1px solid #2a3830}
+.row:last-child{border-bottom:1px solid #2a3830}
+.num{font-family:'Cairo',sans-serif;font-weight:900;font-size:44px;color:#f2b33d}
+.row h3{font-family:'Cairo',sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,40px);line-height:1.3}
+.row p{color:#b7c2b2;line-height:1.85;margin-top:6px;font-size:16.5px}
+.row .go{display:inline-block;margin-top:10px;color:#f2b33d;font-weight:800;font-size:15px}
+.row .ph{height:168px;overflow:hidden;border-radius:6px}
+.row .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.row:hover .ph img,.row:focus-visible .ph img{transform:scale(1.06)}
+.row:nth-child(even) .ph{height:120px}
+.foot{padding:70px 5vw 46px;background:#08100c;margin-top:60px}
+.foot h2{font-family:'Cairo',sans-serif;font-weight:900;font-size:34px;margin-bottom:26px}
+.exts{display:flex;flex-wrap:wrap;gap:12px}
+.ext{border:1px solid #3a4a3e;padding:11px 24px;border-radius:999px;font-weight:700}
+.ext:hover,.ext:focus-visible{background:#f2b33d;color:#17231b;border-color:#f2b33d}
+.copy{margin-top:44px;color:#93a38f;font-size:14px;line-height:1.9;border-top:1px solid #223028;padding-top:22px}
+@media(max-width:760px){
+ .hero{min-height:88svh}
+ .top{padding:16px 4vw}
+ .top .brand{font-size:16px;padding:8px 14px}
+ .top nav{font-size:13.5px}
+ .top nav a{padding:5px 10px}
+ .hero-in{padding:0 5vw 44px}
+ .kicker{font-size:14px}
+ .hero p{font-size:16.5px}
+ .index{padding:60px 5vw 20px}
+ .row{grid-template-columns:52px 1fr;gap:14px 16px;padding:22px 0}
+ .row .ph{grid-column:1/-1;height:190px!important}
+ .num{font-size:30px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<img src="img/kids-hike.jpg" alt="كشافون يسيرون في الغابة">
+<div class="shade"></div>
+<div class="top">
+<div class="brand"><img src="img/logo.png" alt="شعار نجم السلام">نجم <b>السلام</b> الكشفية</div>
+<nav aria-label="التنقل الرئيسي">
+<a href="#sections">الأقسام</a>
+<a href="#law">قانون الكشاف</a>
+<a href="#links">روابط تهمك</a>
+</nav>
+</div>
+<div class="hero-in">
+<div class="kicker">تسعة أقسام · قانون الكشاف · روابط تهمك</div>
+<h1>مجموعات نجم السلام<span class="thin">الكشفية</span></h1>
+<p>أقسام الموقع التسعة: كشافة ومرشدات، ترانيم وعظات، شاراتى، برامجى، رحلاتى، معسكراتى، أجندتى، هيا بنا نتعلم، ومجلتى الشهرية.</p>
+<a class="cta" href="#sections">اكتشف الأقسام ↓</a>
+</div>
+</header>
+
+<div class="marquee" id="law" aria-label="قانون الكشاف: صادق، مخلص، نافع، ودود، مؤدب، رفيق، مطيع، باش، مقتصد، نظيف">
+<div aria-hidden="true">صادق ✦ مخلص ✦ نافع ✦ ودود ✦ مؤدب ✦ رفيق ✦ مطيع ✦ باش ✦ مقتصد ✦ نظيف ✦ صادق ✦ مخلص ✦ نافع ✦ ودود ✦ مؤدب ✦ رفيق ✦ مطيع ✦ باش ✦ مقتصد ✦ نظيف ✦&nbsp;</div>
+</div>
+
+<main class="index" id="sections">
+<h2>أقسام الموقع</h2>
+<p class="sub">الأقسام التسعة كما هي في الموقع الأصلي، وكل صفحاتها منقولة هنا داخل موقعنا.</p>
+
+<a class="row" href="sections/scouts.html">
+<span class="num">01</span>
+<span><h3>كشافة ومرشدات</h3><p>من صفحات القسم: «كشفيات» — الكشافة الجوية وتاريخ الكشافة في مصر من عام 1914</p><span class="go">ادخل القسم ←</span></span>
+<span class="ph"><img src="img/jamboree.jpg" alt="كشافة ومرشدات"></span>
+</a>
+
+<a class="row" href="sections/hymns.html">
+<span class="num">02</span>
+<span><h3>ترانيم وعظات</h3><p>قسم من أقسام الموقع الأصلي التسعة</p><span class="go">ادخل القسم ←</span></span>
+<span class="ph"><img src="img/candles.jpg" alt="ترانيم وعظات"></span>
+</a>
+
+<a class="row" href="sections/badges.html">
+<span class="num">03</span>
+<span><h3>شاراتى</h3><p>شارات حياة الخلاء والشارات المهنية والرياضية ومتطلبات الحصول عليها</p><span class="go">ادخل القسم ←</span></span>
+<span class="ph"><img src="img/compass.jpg" alt="شاراتى"></span>
+</a>
+
+<a class="row" href="sections/programs.html">
+<span class="num">04</span>
+<span><h3>برامجى</h3><p>«برامج العمل» — برنامج نشاط الموسم الكشفى 2011 / 2012</p><span class="go">ادخل القسم ←</span></span>
+<span class="ph"><img src="img/hands-team.jpg" alt="برامجى"></span>
+</a>
+
+<a class="row" href="sections/trips.html">
+<span class="num">05</span>
+<span><h3>رحلاتى</h3><p>من رحلات المجموعات: الرحلة إلى مارمينا وأديرة وادى النطرون (2010)</p><span class="go">ادخل القسم ←</span></span>
+<span class="ph"><img src="img/nile.jpg" alt="رحلاتى"></span>
+</a>
+
+<a class="row" href="sections/camps.html">
+<span class="num">06</span>
+<span><h3>معسكراتى</h3><p>ختام الموسم الكشفى 2008 / 2009 وحصاد الموسم</p><span class="go">ادخل القسم ←</span></span>
+<span class="ph"><img src="img/kids-campfire.jpg" alt="معسكراتى"></span>
+</a>
+
+<a class="row" href="sections/agenda.html">
+<span class="num">07</span>
+<span><h3>أجندتى</h3><p>أغانٍ كشفية وصيحات، والعصا الكشفية، ودليل المعسكر الكشفى</p><span class="go">ادخل القسم ←</span></span>
+<span class="ph"><img src="img/kids-trail.jpg" alt="أجندتى"></span>
+</a>
+
+<a class="row" href="sections/learn.html">
+<span class="num">08</span>
+<span><h3>هيا بنا نتعلم</h3><p>من صفحات التعلم: استخدام المفاتيح للعمل ضمن المستندات</p><span class="go">ادخل القسم ←</span></span>
+<span class="ph"><img src="img/forest-path.jpg" alt="هيا بنا نتعلم"></span>
+</a>
+
+<a class="row" href="sections/magazine.html">
+<span class="num">09</span>
+<span><h3>مجلتى الشهرية</h3><p>قسم من أقسام الموقع الأصلي التسعة</p><span class="go">ادخل القسم ←</span></span>
+<span class="ph"><img src="img/kids-circle.jpg" alt="مجلتى الشهرية"></span>
+</a>
+<a class="row" href="sections/other.html">
+<span class="num">10</span>
+<span><h3>صفحات أخرى</h3><p>معرض صور العذراء مريم، والأنبا بموا، وأنا وكنيستى، وفريق القائد مارمرقص</p><span class="go">ادخل الصفحات ←</span></span>
+<span class="ph"><img src="img/candles.jpg" alt="صفحات أخرى"></span>
+</a>
+</main>
+
+<footer class="foot" id="links">
+<h2>روابط تهمك</h2>
+<div class="exts">
+<a class="ext" href="http://www.aghapy.tv/streaming.php?tv=aghapy&stream=live" target="_blank" rel="noopener">قناة أغابى</a>
+<a class="ext" href="http://www.wataninet.com/" target="_blank" rel="noopener">جريدة وطنى</a>
+<a class="ext" href="http://www.mahraganalkraza.com/" target="_blank" rel="noopener">مهرجان الكرازة</a>
+<a class="ext" href="http://www.copticpope.org/" target="_blank" rel="noopener">مجلة الكرازة</a>
+<a class="ext" href="http://www.ctvchannel.tv/" target="_blank" rel="noopener">قناة CTV</a>
+<a class="ext" href="http://www.facebook.com/profile.php?id=100001769977074" target="_blank" rel="noopener">صفحتنا على الفيس بوك</a>
+<a class="ext" href="http://peacestar.freetzi.com/" target="_blank" rel="noopener">peacestar.freetzi.com</a>
+<a class="ext" href="http://aghnaty.coolpage.biz/" target="_blank" rel="noopener">aghnaty.coolpage.biz</a>
+<a class="ext" href="mailto:peacestare@windowslive.com">peacestare@windowslive.com</a>
+</div>
+<div class="copy">مجموعات نجم السلام الكشفية — كل أقسام الموقع وصفحاته هنا في موقعنا.</div>
+</footer>
+</body>
+</html>
