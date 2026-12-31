@@ -140,3 +140,58 @@ html[data-theme="light"] .ext{padding:18px 6px;font-weight:800;font-size:18px}
 html[data-theme="light"] .foot-links{justify-content:flex-start}
 @media(max-width:820px){html[data-theme="light"] .exts{grid-template-columns:1fr 1fr}}
 html[data-theme="light"] .ext{border:0;border-bottom:1px solid #3a3a3a;border-radius:0;background:transparent}
+/* ===== CONSISTENCY FIX 2026-12-31 (Mark: «الموقع مش متناسق») ===== */
+/* inner header: brand + theme on row 1, full nav centered on row 2 — same everywhere */
+.top{row-gap:8px}
+.top .brand{order:1}
+.top .theme-btn{order:2;margin-inline-start:auto;width:38px;height:38px}
+.top nav{order:3;flex:1 1 100%;justify-content:center;border-top:1px solid var(--line);padding-top:8px;row-gap:2px}
+.top nav a{padding:6px 10px}
+/* homepage full nav, both themes */
+.home-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 6px}
+.home-nav a{padding:7px 12px;font-weight:700;font-size:15.5px;white-space:nowrap;text-decoration:none;border-bottom:2px solid transparent}
+.light-nav{border-bottom:1px solid #141414;padding:10px 0 8px;font-family:'Cairo',sans-serif}
+.light-nav a{color:#3d3a33}
+.light-nav a:hover,.light-nav a:focus-visible{color:#c8102e;border-bottom-color:#c8102e}
+.light-nav a.on{color:#c8102e;border-bottom-color:#c8102e}
+.dark-nav{position:absolute;top:82px;right:5vw;left:5vw;z-index:3}
+.dark-nav a{color:#e6dec8;border:1px solid rgba(212,175,55,.4);border-radius:999px;padding:6px 14px;background:rgba(7,9,12,.5);font-size:15px}
+.dark-nav a:hover,.dark-nav a:focus-visible,.dark-nav a.on{color:#07090c;background:#d4af37;border-color:#d4af37}
+.hero{padding-top:185px}
+.brand .btools{display:inline-flex;align-items:center}
+.mast-tools{display:inline-flex;align-items:center}
+.mast .meta{flex-wrap:nowrap}
+/* developer credit: by-line, Mark, clear gap, Pavly, then made-with-love */
+.dev-line{line-height:1.9}
+.dev-by{display:block}
+.dev-name{display:block;margin-top:16px}
+.dev-name-2{margin-top:30px}
+.made-love{margin-top:24px}
+/* bidi: keep "96 صفحة" together in descriptions */
+.mindex .item p,.band p,.lead{unicode-bidi:plaintext}
+/* footer external links never break word-per-line */
+.ext{overflow-wrap:anywhere}
+html[data-theme="light"] .ext[href^="mailto"]{grid-column:1/-1}
+@media(max-width:760px){
+ .top{padding:10px 4vw}
+ .top nav{font-size:14.5px}
+ .top nav a{padding:5px 8px}
+ .home-nav a{font-size:14.5px;padding:6px 9px}
+ .dark-nav{top:76px;right:3vw;left:3vw;gap:6px 5px}
+ .dark-nav a{padding:5px 11px;font-size:14px}
+ .hero{padding-top:215px}
+ .brand{top:18px;right:4vw;left:4vw}
+ .brand .bname{font-size:17.5px}
+ .mast{padding:20px 4vw 0}
+ .mast .meta{font-size:13px;gap:10px}
+ .mast .theme-btn{width:36px;height:36px}
+ .mlaw{font-size:16px;padding:22px 4vw 4px}
+ .mlaw span{padding:0 10px}
+ html[data-theme="light"] .ext{font-size:16px;padding:14px 4px}
+ .lang-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:400px){
+ .mast .meta{font-size:12.5px;letter-spacing:0}
+ .top .brand{font-size:16.5px}
+ .top nav a{padding:5px 6px}
+}
