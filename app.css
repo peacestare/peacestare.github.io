@@ -174,3 +174,11 @@ html[data-theme="light"] .made-love{color:#c8102e}
 }
 
 .gear-btn{text-decoration:none}
+
+/* ===== NO HEADER NAV 2026-12-31 (Mark: «شيل دة») ===== */
+/* header = star logo + site name + gear only; hero rises into freed space */
+.hero{padding-top:112px}
+.top{row-gap:0}
+@media(max-width:760px){
+ .hero{padding-top:104px}
+}
