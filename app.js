@@ -78,7 +78,6 @@ function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localSto
 function getLang(){var l=store("ps-lang");return LANGS.indexOf(l)>=0?l:"ar";}
 function getTheme(){return store("ps-theme")==="dark"?"dark":"light";}
 function applyTheme(t){document.documentElement.setAttribute("data-theme",t);store("ps-theme",t);
- document.querySelectorAll("[data-theme-btn]").forEach(function(b){b.setAttribute("aria-pressed",t==="dark"?"true":"false");});
  document.querySelectorAll("[data-theme-choice]").forEach(function(b){b.classList.toggle("sel",b.getAttribute("data-theme-choice")===t);});}
 function applyLang(l){var d=I18N[l]||I18N.ar;var root=document.documentElement;
  root.setAttribute("lang",l);root.setAttribute("dir",l==="ar"?"rtl":"ltr");store("ps-lang",l);
@@ -88,7 +87,7 @@ function applyLang(l){var d=I18N[l]||I18N.ar;var root=document.documentElement;
   if(el.hasAttribute("data-s")){var sk=el.getAttribute("data-s");v=v.replace("{s}",d[sk]||sk);}
   el.innerHTML=v;});
  document.querySelectorAll("[data-lang-choice]").forEach(function(b){b.classList.toggle("sel",b.getAttribute("data-lang-choice")===l);});
- document.querySelectorAll("[data-theme-btn]").forEach(function(b){b.setAttribute("aria-label",d.theme_toggle);b.title=d.theme_toggle;});
+ document.querySelectorAll("[data-gear-btn]").forEach(function(b){b.setAttribute("aria-label",d.nav_settings);b.title=d.nav_settings;});
  var tk=document.body&&document.body.getAttribute("data-title-key");
  if(tk&&d[tk])document.title=(tk==="full"?d.full:d[tk]+" | "+d.full);
  document.querySelectorAll(".pager a:not([data-i18n]),.crumb-arrow").forEach(function(a){
@@ -97,8 +96,6 @@ function applyLang(l){var d=I18N[l]||I18N.ar;var root=document.documentElement;
 }
 function init(){
  applyTheme(getTheme());applyLang(getLang());
- document.querySelectorAll("[data-theme-btn]").forEach(function(b){b.addEventListener("click",function(){
-  applyTheme(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark");});});
  document.querySelectorAll("[data-theme-choice]").forEach(function(b){b.addEventListener("click",function(){
   applyTheme(b.getAttribute("data-theme-choice"));});});
  document.querySelectorAll("[data-lang-choice]").forEach(function(b){b.addEventListener("click",function(){
